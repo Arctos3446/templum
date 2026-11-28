@@ -21,13 +21,17 @@ App personal de entrenamiento al estilo de Hevy, con identidad católica: el cue
 
 **Dibujos de los ejercicios (2026-11-28):** quedaban 53 sin dibujo. Se le mostró al usuario https://claude.ai/artifact/UwSuXmXZphDnF2cizEDQ5F, con dos partes:
 - **Parte 1 (hecha y publicada):** se sacaron dibujos de la colección completa de Everkinetic (github.com/everkinetic/data, `dist/svg`). El usuario aprobó 14: remo a una mano y remo con mancuernas → 0024, remo con barra → 0028, jalón al pecho → 0093, peso muerto desde rack → 0099, sentadilla búlgara → 0147, press militar → 0004, curl invertido → 0257, tras nuca en polea → 0164, crunch invertido → 0287, crunch oblicuo → 0289, crunch en máquina → 0288, rueda abdominal → 0286 y flexiones abiertas → 0077. **Rechazó** dominadas supinas → 0091 ("se ve raro"), puente de glúteos y hip thrust → 0109 (sin barra), press de hombros con mancuernas → 0031 (parece press de pecho) y peck deck invertido → 0035 ("no es así"). Para limpiar un original se deja solo el grupo `<g fill="#333">` con `fill="currentColor"`. Muchos ejercicios de Everkinetic (press de hombros de pie, press en máquina, jalón abierto, peck deck) **no traen dibujo**.
-- **Parte 2 (pendiente):** quedan 39 sin dibujo. Para ellos se probó una figura de línea propia, de perfil, generada con `contenido/figura/figura.py` (posturas con ángulos; las partes de adelante tapan a las de atrás con máscaras SVG). Las pruebas están en `contenido/figura/pruebas.py`, y las dos fases comparten la misma caja para que no salten. **Falta que el usuario diga si le gusta**, o si esos 39 se quedan con el mapa de músculos.
+- **Parte 2 (pendiente):** quedan 39 sin dibujo (más 6 de los ejercicios de casa agregados después). Para ellos se probó una figura de línea propia, de perfil, generada con `contenido/figura/figura.py` (posturas con ángulos; las partes de adelante tapan a las de atrás con máscaras SVG). Las pruebas están en `contenido/figura/pruebas.py`, y las dos fases comparten la misma caja para que no salten. **Falta que el usuario diga si le gusta**, o si esos 39 se quedan con el mapa de músculos.
+
+**Datos que se borraban (2026-11-28):** al usuario se le borraba la rutina cada vez que cerraba Firefox. La causa es que sale con **⋮ → "Salir"**: esa opción solo aparece cuando está encendido "Eliminar datos de navegación al salir", que borra los datos del sitio (IndexedDB). No es un error de la app, y ninguna web puede salvarse de eso. Las soluciones son: cerrar Firefox deslizándolo desde las apps recientes (no con "Salir"), quitar "Cookies y datos de sitios" de ese ajuste, o la nube (Etapa 4).
+
+**Rutina en casa (2026-11-28):** plantilla `casa-peso-corporal`, para los días que falta al gimnasio (solo peso corporal, sin dominadas y sin días fijos). Casa · Torso reemplaza a Torso A o B y Casa · Pierna reemplaza a Pierna. Para ella se agregaron 8 ejercicios a la biblioteca: remo invertido bajo una mesa, superman (dibujo 0105), flexiones en pica, sentadilla búlgara sin peso, estocadas sin peso, curl femoral con toalla, puente de glúteos (dibujo 0109, que aquí sí calza porque no lleva barra) y pantorrillas en un escalón. Se agrega desde https://arctos3446.github.io/templum/#/plantilla/casa-peso-corporal.
 
 **Rutina actual (2026-11-28):** al usuario se le borró la rutina (no sabe cómo). La rutina nueva, agregada desde Firefox, **sí aparece en la app instalada**: el navegador y la app comparten los datos. Pidió una rutina de 3 días: 2 de torso y 1 de pierna. Es la plantilla `torso-pierna-3-dias`: Torso A (miércoles, fuerza, con 4×4), Torso B (viernes, músculo, Z2 en trote) y Pierna (sábado, sentadilla y peso muerto rumano, Z2 en bicicleta). Se agrega desde https://arctos3446.github.io/templum/#/plantilla/torso-pierna-3-dias. Mismos criterios que la de 4 días (RIR y sustitutos en la nota).
 
 **Rutina anterior (2026-11-01):** se cargó como plantilla. Para agregarla a la app se abre https://arctos3446.github.io/templum/#/plantilla/concurrente-4-dias en el navegador del celular y se toca "Agregar estas 4 rutinas": Inferior A (lunes), Superior A (martes), Inferior B (jueves) y Superior B (viernes). El RIR y los sustitutos van en la nota de cada ejercicio. El 4×4 son 4 series de "4 min" con 3:00 de descanso (recuperación activa). En cardio, los km son opcionales.
 
-**Próxima sesión:** el usuario usa la app en su Samsung A16 con **Firefox** (instalada). El 2026-11-29 empieza la rutina de 3 días. Hay que preguntarle cómo le fue y qué errores encontró, y si quiere la figura propia para los 39 dibujos que faltan (ver arriba). También queda pendiente "Mis versículos" (frases propias, que está en la maqueta de Ajustes).
+**Próxima sesión:** preguntar si dejó de usar "Salir" en Firefox y si la rutina ya no se borra. El usuario usa la app en su Samsung A16 con **Firefox** (instalada). El 2026-11-29 empieza la rutina de 3 días. Hay que preguntarle cómo le fue y qué errores encontró, y si quiere la figura propia para los 39 dibujos que faltan (ver arriba). También queda pendiente "Mis versículos" (frases propias, que está en la maqueta de Ajustes).
 
 
 ## Próximos pasos
@@ -46,7 +50,7 @@ App personal de entrenamiento al estilo de Hevy, con identidad católica: el cue
 ## Decisiones tomadas
 
 **Funciones**
-- Ejercicios **sin fotos de personas reales**. El usuario eligió el **dibujo de línea** en oro, de Everkinetic (CC BY-SA 4.0: hay que darle crédito en Ajustes). 75 ejercicios tienen dibujo (61 al principio + 14 el 2026-11-28); los otros 39 muestran el mapa de músculos. Los músculos de cada ejercicio vienen de free-exercise-db.
+- Ejercicios **sin fotos de personas reales**. El usuario eligió el **dibujo de línea** en oro, de Everkinetic (CC BY-SA 4.0: hay que darle crédito en Ajustes). 77 ejercicios tienen dibujo (61 al principio, 14 el 2026-11-28 y 2 de los de casa); los otros 45 muestran el mapa de músculos. Los músculos de cada ejercicio vienen de free-exercise-db.
 - Rutinas fijas que se pueden editar durante el entrenamiento. Al terminar, la app pregunta si guardar los cambios en la rutina.
 - Temporizador de descanso, récords personales, columna "Anterior", calendario e historial.
 - El análisis se hace con gráficos y avisos con reglas simples: estancamiento de 3 o más semanas, buen progreso, días sin entrenar. Para ir más a fondo está el botón "Copiar resumen", que se pega en un chat con Claude; no hay API dentro de la app.
@@ -109,7 +113,7 @@ src/
   lib/summary.ts               "Copiar resumen para Claude" (últimas 8 semanas, rutinas, ejercicios, récords y avisos)
   styles/parte7.css            Tus datos, el mensaje breve (toast) y las plantillas
   screens/Plantilla.tsx        Rutinas preparadas: /#/plantilla/:id lee public/plantillas/:id.json y las agrega con un toque
-public/plantillas/             concurrente-4-dias.json: la rutina del usuario (4 días), adaptada desde Rutina.md
+public/plantillas/             concurrente-4-dias.json (adaptada desde Rutina.md), torso-pierna-3-dias.json y casa-peso-corporal.json
 Rutina.md                      Rutina que Claude le armó al usuario en claude.ai. Tiene datos personales: está en .gitignore y NUNCA se publica
 public/dibujos/                Copia de contenido/dibujos que usa la app (si cambia un dibujo, copiarlo aquí)
 diseno/
@@ -119,9 +123,9 @@ contenido/
   versiculos.json              91 versículos aprobados: id, tema, ref, texto, momentos[]
   versiculos-descartados.json  17 que quitó el usuario (no usar)
   oraciones.json               9 oraciones aprobadas: id, momento (inicio|cierre), tipo, titulo, texto
-  ejercicios.json              114 ejercicios (112 aprobados + máquina de remo y caminata, agregados el 2026-11-01 para la rutina del usuario): id, nombre, grupo, equipo, tipo, musculoPrincipal, musculosSecundarios, idOriginal, dibujos[]
+  ejercicios.json              122 ejercicios (112 aprobados + máquina de remo y caminata el 2026-11-01, y 8 de peso corporal para la rutina en casa el 2026-11-28): id, nombre, grupo, equipo, tipo, musculoPrincipal, musculosSecundarios, idOriginal, dibujos[]
   ejercicios-descartados.json  58 que quitó el usuario (no usar)
-  instrucciones.json           "Cómo hacerlo" de los 112 ejercicios: id → pasos[] y consejo. Los escribió Claude; el usuario no quiso revisarlos uno por uno
+  instrucciones.json           "Cómo hacerlo" de los 122 ejercicios: id → pasos[] y consejo. Los escribió Claude; el usuario no quiso revisarlos uno por uno
   dibujos/                     Dibujos de línea de Everkinetic (relaxation y tension), en currentColor
   calendario.json              223 celebraciones fijas y 11 móviles: fecha o regla, nombre, rango, color, delSenor, region, precedencia
   liturgia.js                  Cálculo del día litúrgico (Pascua, tiempos, precedencia y traslados). Pasa a src/lib/liturgia.ts

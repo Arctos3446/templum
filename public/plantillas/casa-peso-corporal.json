@@ -1,0 +1,137 @@
+{
+ "id": "casa-peso-corporal",
+ "nombre": "Rutina en casa: peso corporal",
+ "descripcion": "Para los días que no puedas ir al gimnasio, solo con tu cuerpo y sin dominadas. Si faltas a Torso A o a Torso B, haz Casa · Torso. Si faltas a Pierna, haz Casa · Pierna.",
+ "consejos": [
+  "Calentamiento: 5 min de trote en el lugar o saltos suaves, y una serie fácil del primer ejercicio.",
+  "RIR = repeticiones que te quedarían con buena técnica al terminar la serie. Va en la nota de cada ejercicio.",
+  "Cuando llegues arriba del rango en todas las series, pasa a la versión más difícil que dice la nota.",
+  "En los ejercicios de una pierna, anota las repeticiones de cada pierna (no la suma)."
+ ],
+ "rutinas": [
+  {
+   "nombre": "Casa · Torso",
+   "dias": [],
+   "ejercicios": [
+    {
+     "ejercicioId": "flexiones",
+     "series": 4,
+     "objetivo": "8–15",
+     "descanso": 90,
+     "nota": "RIR 1–2. Si pasas de 15, cambia a flexiones declinadas (pies sobre una silla)."
+    },
+    {
+     "ejercicioId": "remo-invertido-bajo-una-mesa",
+     "series": 4,
+     "objetivo": "8–12",
+     "descanso": 90,
+     "nota": "RIR 1–2. Reemplaza a las dominadas. Revisa que la mesa no se vuelque. Más difícil: piernas estiradas. Sin mesa: remo con una toalla atada a la manilla de una puerta cerrada."
+    },
+    {
+     "ejercicioId": "flexiones-en-pica",
+     "series": 3,
+     "objetivo": "6–12",
+     "descanso": 90,
+     "nota": "RIR 2. Reemplaza al press militar. Más difícil: pies sobre una silla."
+    },
+    {
+     "ejercicioId": "fondos-para-triceps",
+     "series": 3,
+     "objetivo": "8–15",
+     "descanso": 75,
+     "nota": "RIR 1–2. Con las manos en el borde de una silla firme o del sillón."
+    },
+    {
+     "ejercicioId": "superman",
+     "series": 3,
+     "objetivo": "12–15",
+     "descanso": 60,
+     "nota": "Mantén 2 segundos arriba en cada repetición."
+    },
+    {
+     "ejercicioId": "flexiones-cerradas",
+     "series": 2,
+     "objetivo": "8–15",
+     "descanso": 75,
+     "nota": "RIR 0–1. Manos juntas bajo el pecho, codos pegados al cuerpo."
+    },
+    {
+     "ejercicioId": "plancha",
+     "series": 3,
+     "objetivo": "30–45 s",
+     "descanso": 60,
+     "nota": "Cuerpo recto, glúteos apretados. Cuando pases de 60 s, sube un pie."
+    },
+    {
+     "ejercicioId": "trotar-al-aire-libre",
+     "series": 1,
+     "objetivo": "20–30 min",
+     "descanso": 0,
+     "nota": "Zona 2: suave, a un ritmo en que puedas conversar. También sirve caminata rápida o saltar la cuerda."
+    }
+   ]
+  },
+  {
+   "nombre": "Casa · Pierna",
+   "dias": [],
+   "ejercicios": [
+    {
+     "ejercicioId": "sentadilla-bulgara-sin-peso",
+     "series": 4,
+     "objetivo": "10–15",
+     "descanso": 90,
+     "nota": "RIR 1–2. Por pierna. Pie de atrás sobre una silla. Más difícil: bajar en 3 segundos con pausa abajo."
+    },
+    {
+     "ejercicioId": "sentadilla-libre",
+     "series": 3,
+     "objetivo": "15–25",
+     "descanso": 75,
+     "nota": "RIR 2. Baja en 3 segundos."
+    },
+    {
+     "ejercicioId": "curl-femoral-con-toalla",
+     "series": 3,
+     "objetivo": "8–12",
+     "descanso": 75,
+     "nota": "RIR 1–2. Reemplaza al peso muerto rumano y al curl femoral. Piso liso y calcetines o una toalla."
+    },
+    {
+     "ejercicioId": "puente-de-gluteos",
+     "series": 3,
+     "objetivo": "10–15",
+     "descanso": 60,
+     "nota": "RIR 1. A una pierna (por pierna). Si es muy difícil, con las dos piernas y 15–20."
+    },
+    {
+     "ejercicioId": "estocadas-sin-peso",
+     "series": 2,
+     "objetivo": "10–12",
+     "descanso": 75,
+     "nota": "RIR 2. Por pierna. Si molesta la rodilla, da el paso hacia atrás."
+    },
+    {
+     "ejercicioId": "pantorrillas-en-un-escalon",
+     "series": 3,
+     "objetivo": "12–20",
+     "descanso": 60,
+     "nota": "RIR 0–1. A una pierna, bajando lento."
+    },
+    {
+     "ejercicioId": "crunch-invertido",
+     "series": 3,
+     "objetivo": "10–15",
+     "descanso": 60,
+     "nota": "Sube la cadera con el abdomen, sin impulso."
+    },
+    {
+     "ejercicioId": "trotar-al-aire-libre",
+     "series": 1,
+     "objetivo": "20–30 min",
+     "descanso": 0,
+     "nota": "Zona 2: suave, a un ritmo en que puedas conversar. También sirve caminata rápida o saltar la cuerda."
+    }
+   ]
+  }
+ ]
+}

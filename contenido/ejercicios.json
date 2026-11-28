@@ -1734,5 +1734,113 @@
       "Pantorrillas"
     ],
     "dibujos": []
+  },
+  {
+    "id": "remo-invertido-bajo-una-mesa",
+    "nombre": "Remo invertido bajo una mesa",
+    "grupo": "Espalda",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Espalda media",
+    "musculosSecundarios": [
+      "Dorsales",
+      "Bíceps",
+      "Hombros"
+    ],
+    "dibujos": []
+  },
+  {
+    "id": "superman",
+    "nombre": "Superman",
+    "grupo": "Espalda",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Espalda baja",
+    "musculosSecundarios": [
+      "Glúteos",
+      "Isquiotibiales"
+    ],
+    "dibujos": [
+      "dibujos/0105-relaxation.svg",
+      "dibujos/0105-tension.svg"
+    ]
+  },
+  {
+    "id": "flexiones-en-pica",
+    "nombre": "Flexiones en pica",
+    "grupo": "Hombro",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Hombros",
+    "musculosSecundarios": [
+      "Tríceps",
+      "Pecho"
+    ],
+    "dibujos": []
+  },
+  {
+    "id": "sentadilla-bulgara-sin-peso",
+    "nombre": "Sentadilla búlgara sin peso",
+    "grupo": "Pierna",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Cuádriceps",
+    "musculosSecundarios": [
+      "Glúteos",
+      "Isquiotibiales"
+    ],
+    "dibujos": []
+  },
+  {
+    "id": "estocadas-sin-peso",
+    "nombre": "Estocadas sin peso",
+    "grupo": "Pierna",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Cuádriceps",
+    "musculosSecundarios": [
+      "Glúteos",
+      "Isquiotibiales",
+      "Pantorrillas"
+    ],
+    "dibujos": []
+  },
+  {
+    "id": "curl-femoral-con-toalla",
+    "nombre": "Curl femoral con toalla",
+    "grupo": "Pierna",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Isquiotibiales",
+    "musculosSecundarios": [
+      "Glúteos",
+      "Pantorrillas"
+    ],
+    "dibujos": []
+  },
+  {
+    "id": "puente-de-gluteos",
+    "nombre": "Puente de glúteos",
+    "grupo": "Pierna",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Glúteos",
+    "musculosSecundarios": [
+      "Isquiotibiales"
+    ],
+    "dibujos": [
+      "dibujos/0109-relaxation.svg",
+      "dibujos/0109-tension.svg"
+    ]
+  },
+  {
+    "id": "pantorrillas-en-un-escalon",
+    "nombre": "Pantorrillas en un escalón",
+    "grupo": "Pierna",
+    "equipo": "Peso corporal",
+    "tipo": "peso_corporal",
+    "musculoPrincipal": "Pantorrillas",
+    "musculosSecundarios": [],
+    "dibujos": []
   }
 ]

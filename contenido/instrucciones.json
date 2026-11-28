@@ -1023,5 +1023,77 @@
       "Anota los kilómetros y el tiempo al terminar."
     ],
     "consejo": "Un buen calzado basta. Sirve como descanso activo en los días sin gimnasio."
+  },
+  "remo-invertido-bajo-una-mesa": {
+    "pasos": [
+      "Acuéstate de espaldas bajo una mesa firme, con el pecho justo debajo del borde.",
+      "Toma el borde con las manos al ancho de los hombros.",
+      "Con el cuerpo recto de los talones a la cabeza, tira hasta que el pecho llegue cerca de la mesa.",
+      "Junta los omóplatos arriba y baja lento hasta estirar los brazos."
+    ],
+    "consejo": "Antes de empezar, revisa que la mesa no se vuelque. Con las rodillas dobladas es más fácil y con las piernas estiradas, más difícil."
+  },
+  "superman": {
+    "pasos": [
+      "Acuéstate boca abajo con los brazos estirados hacia adelante.",
+      "Levanta al mismo tiempo los brazos, el pecho y las piernas unos centímetros del suelo.",
+      "Mantén arriba 2 segundos, con la mirada hacia el suelo.",
+      "Baja con control y repite."
+    ],
+    "consejo": "No tires el cuello hacia atrás. El movimiento es corto: lo que importa es apretar la espalda baja y los glúteos."
+  },
+  "flexiones-en-pica": {
+    "pasos": [
+      "Ponte en posición de flexión y sube la cadera hasta que el cuerpo forme una V invertida.",
+      "Acerca los pies a las manos todo lo que puedas sin doblar mucho las rodillas.",
+      "Dobla los codos y baja la cabeza hacia el suelo, entre las manos.",
+      "Empuja hasta estirar los brazos."
+    ],
+    "consejo": "Es más difícil con los pies sobre una silla. Sirve como paso previo a las flexiones en parada de manos."
+  },
+  "sentadilla-bulgara-sin-peso": {
+    "pasos": [
+      "Párate a un paso largo delante de una silla o un sillón y apoya el empeine del pie de atrás sobre ella.",
+      "Con el torso derecho, baja hasta que la rodilla de atrás casi toque el suelo.",
+      "Empuja con el talón de la pierna de adelante para subir.",
+      "Haz todas las repeticiones de una pierna y luego cambia."
+    ],
+    "consejo": "La rodilla de adelante sigue la línea del pie. Si se vuelve fácil, baja más lento (3 segundos) o haz una pausa abajo."
+  },
+  "estocadas-sin-peso": {
+    "pasos": [
+      "De pie, con los pies al ancho de la cadera.",
+      "Da un paso largo hacia adelante y baja hasta que ambas rodillas formen un ángulo recto.",
+      "Empuja con el pie de adelante para volver a la posición inicial.",
+      "Alterna las piernas o haz primero todas las de un lado."
+    ],
+    "consejo": "Si te cuesta el equilibrio, da el paso hacia atrás en vez de adelante: cuida más las rodillas."
+  },
+  "curl-femoral-con-toalla": {
+    "pasos": [
+      "Acuéstate de espaldas en un piso liso, con los talones sobre una toalla y las rodillas dobladas.",
+      "Levanta la cadera como en el puente de glúteos.",
+      "Sin bajar la cadera, desliza los talones hacia adelante hasta casi estirar las piernas.",
+      "Recógelos de vuelta tirando con los talones."
+    ],
+    "consejo": "Funciona mejor sobre baldosa o madera, con calcetines o una toalla. Si es muy difícil, estira las piernas despacio y recógelas con la cadera abajo."
+  },
+  "puente-de-gluteos": {
+    "pasos": [
+      "Acuéstate de espaldas con las rodillas dobladas y los pies apoyados cerca de la cadera.",
+      "Empuja con los talones y levanta la cadera hasta que el cuerpo quede recto de las rodillas a los hombros.",
+      "Aprieta los glúteos arriba 1 o 2 segundos.",
+      "Baja lento sin apoyar del todo y repite."
+    ],
+    "consejo": "Para hacerlo más difícil, hazlo con una pierna estirada en el aire (a una pierna)."
+  },
+  "pantorrillas-en-un-escalon": {
+    "pasos": [
+      "Párate con la punta de un pie en el borde de un escalón y el talón en el aire.",
+      "Afírmate de la pared o de la baranda para el equilibrio.",
+      "Sube en puntillas lo más alto que puedas y mantén un segundo.",
+      "Baja lento hasta que el talón quede bajo el escalón y repite."
+    ],
+    "consejo": "Con los dos pies es más fácil. Bajar lento (3 segundos) le da más trabajo al músculo."
   }
 }
