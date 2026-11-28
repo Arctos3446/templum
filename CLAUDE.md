@@ -17,6 +17,7 @@ App personal de entrenamiento al estilo de Hevy, con identidad católica: el cue
 | 1 · Contenido | ✅ Aprobada el 2026-11-01 (versículos, oraciones, ejercicios y calendario litúrgico) |
 | 2 · Construcción | ✅ Partes 1 a 7 terminadas el 2026-11-01. Las partes 1 a 4 las aprobó el usuario; la 5 la aceptó, y las 6 y 7 se hicieron a su pedido para publicar pronto |
 | 3 · Publicar e instalar en el celular | ✅ Publicada el 2026-11-01 en **https://arctos3446.github.io/templum/** (repositorio público Arctos3446/templum). ⏳ **Ahora:** el usuario la prueba en el gimnasio y va reportando errores y cambios |
+| 3b · App de Android (.apk) | ✅ Armada y probada el 2026-11-28 (ver "App de Android" abajo). ⏳ Falta que el usuario la instale en su Samsung |
 | 4 · Futuro (nube, Claude dentro de la app, medidas corporales) | Opcional |
 
 **Dibujos de los ejercicios (2026-11-28):** quedaban 53 sin dibujo. Se le mostró al usuario https://claude.ai/artifact/UwSuXmXZphDnF2cizEDQ5F, con dos partes:
@@ -31,7 +32,7 @@ App personal de entrenamiento al estilo de Hevy, con identidad católica: el cue
 
 **Rutina anterior (2026-11-01):** se cargó como plantilla. Para agregarla a la app se abre https://arctos3446.github.io/templum/#/plantilla/concurrente-4-dias en el navegador del celular y se toca "Agregar estas 4 rutinas": Inferior A (lunes), Superior A (martes), Inferior B (jueves) y Superior B (viernes). El RIR y los sustitutos van en la nota de cada ejercicio. El 4×4 son 4 series de "4 min" con 3:00 de descanso (recuperación activa). En cardio, los km son opcionales.
 
-**Próxima sesión:** preguntar si dejó de usar "Salir" en Firefox y si la rutina ya no se borra. El usuario usa la app en su Samsung A16 con **Firefox** (instalada). El 2026-11-29 empieza la rutina de 3 días. Hay que preguntarle cómo le fue y qué errores encontró, y si quiere la figura propia para los 39 dibujos que faltan (ver arriba). También queda pendiente "Mis versículos" (frases propias, que está en la maqueta de Ajustes).
+**Próxima sesión:** preguntar si pudo instalar el `.apk` (y si activó que los enlaces de Templum se abran en la app), y si los datos ya no se borran. El usuario usa la app en su Samsung A16 con **Firefox** (instalada). El 2026-11-29 empieza la rutina de 3 días. Hay que preguntarle cómo le fue y qué errores encontró, y si quiere la figura propia para los 39 dibujos que faltan (ver arriba). También queda pendiente "Mis versículos" (frases propias, que está en la maqueta de Ajustes).
 
 
 ## Próximos pasos
@@ -86,6 +87,7 @@ CLAUDE.md
 package.json                   La app (Vite + React + TypeScript). `npm run dev` la abre en el navegador
 index.html, vite.config.ts     Entrada de la app y configuración (PWA, íconos, versión)
 public/icons/                  Íconos de la app: Chi-Rho dorado sobre púrpura
+capacitor.config.ts, android/   App de Android (.apk) con Capacitor · android-web/ (página sin conexión) · scripts/apk.sh (arma el .apk)
 src/
   main.tsx, App.tsx            Arranque, letras locales (@fontsource) y rutas (HashRouter)
   styles/tokens.css            Colores de la guía (oscuro, claro y Automático)
@@ -144,6 +146,18 @@ contenido/
 - Revisión de versículos: https://claude.ai/artifact/Lcm6pxLmcWWP2AvXaw59D8. Las respuestas están en su base de datos, colecciones `revision` y `propuestas`, ya aplicadas a los JSON.
 - Calendario litúrgico: https://claude.ai/artifact/EB1tJjjY4ovJrW2r6CyVtL (sin base de datos; el usuario responde en el chat).
 - Revisión de ejercicios: https://claude.ai/artifact/YPLDZoMXWhMtcrpRzpwPCs. Las respuestas quedan en su base de datos: `revision` (id → `decision: remove`; la primera ronda de 55 ya está aplicada), `nombres` (id → `nombre` como le dice el usuario), `preferencias/imagen` (`estilo`: dibujo | mapa | nada) y `faltantes` (`nombre`, `grupo`, `nota`). Todo está aplicado.
+
+## App de Android (.apk) (2026-11-28)
+
+El usuario la pidió para no depender de Firefox (al salir con "Salir" se le borraban los datos). No va a Google Play: se instala el archivo a mano.
+- **Capacitor 8** (`capacitor.config.ts`, carpeta `android/`). El usuario eligió **actualizaciones por internet**: la app no trae la web adentro, sino que abre `https://arctos3446.github.io/templum/` (`server.url`). Cada `git push` le llega sola, y sin internet funciona gracias al service worker (probado). `android-web/` solo tiene la página "Sin conexión" para la primera vez sin internet. Sus datos (IndexedDB) quedan dentro de la app, aparte de cualquier navegador.
+- **Hay que rearmar el .apk** solo si cambia algo de Android: `android/`, `capacitor.config.ts`, plugins, ícono o permisos. Comando: `./scripts/apk.sh` → `apk/Templum.apk` (en .gitignore). Antes de rearmar, sube `versionCode` en `android/app/build.gradle`.
+- **Firma:** `~/Android/templum-firma/` (templum.jks + firma.properties), fuera del proyecto y nunca se publica. **Si se pierde, un .apk nuevo no se instala encima** del anterior: habría que desinstalar, y eso borra los datos (salvo que haya un respaldo).
+- Herramientas en el computador (sin sudo): Android SDK en `~/Android/Sdk`, JDK 21 portátil en `~/Android/jdk` (el Java del sistema no trae javac) y un celular simulado `templum` (Android 16). Arranque: `~/Android/Sdk/emulator/emulator -avd templum -no-window -gpu swiftshader_indirect`.
+- Código propio de la app en `src/lib/nativo.ts` (`esApp`): respaldo y CSV se guardan en **Documentos/Templum** (`@capacitor/filesystem`); pantalla encendida con `@capacitor-community/keep-awake`; color de los íconos de la barra según el tema (`SystemBars`); los enlaces `https://arctos3446.github.io/templum/...` abiertos en la app llevan a esa pantalla (`@capacitor/app`, `appUrlOpen`). La vibración funciona con el permiso VIBRATE del manifiesto.
+- Los enlaces no están "verificados" (haría falta un repositorio arctos3446.github.io con assetlinks.json). Para que una plantilla se abra en la app y no en Firefox, el usuario debe activarlo una vez en Ajustes del celular → Aplicaciones → Templum → Establecer como predeterminada → Abrir enlaces compatibles.
+- Para probar cambios web en la app antes de publicar: `npm run build`, `npx vite preview --base /templum/ --port 4199`, `TEMPLUM_URL=http://localhost:4199/templum/ npx cap sync android`, `./gradlew assembleDebug` (con `JAVA_HOME` del JDK portátil), `adb reverse tcp:4199 tcp:4199` e instalar. La versión debug se puede manejar con puppeteer-core vía `adb forward tcp:9333 localabstract:webview_devtools_remote_<pid>`. Después, volver a sincronizar sin `TEMPLUM_URL`.
+- El celular simulado tiene WebView 133: ahí las barras del celular se pintan con el color de la ventana (pergamino o Noche según el modo del celular). Con WebView 140 o más (lo normal en un celular al día), la app se dibuja detrás de las barras y usa `env(safe-area-inset-*)`. Eso no se pudo probar.
 
 ## Cómo quedó construida la Parte 2 (2026-11-01)
 
