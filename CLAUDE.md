@@ -17,7 +17,7 @@ App personal de entrenamiento al estilo de Hevy, con identidad católica: el cue
 | 1 · Contenido | ✅ Aprobada el 2026-11-01 (versículos, oraciones, ejercicios y calendario litúrgico) |
 | 2 · Construcción | ✅ Partes 1 a 7 terminadas el 2026-11-01. Las partes 1 a 4 las aprobó el usuario; la 5 la aceptó, y las 6 y 7 se hicieron a su pedido para publicar pronto |
 | 3 · Publicar e instalar en el celular | ✅ Publicada el 2026-11-01 en **https://arctos3446.github.io/templum/** (repositorio público Arctos3446/templum). ⏳ **Ahora:** el usuario la prueba en el gimnasio y va reportando errores y cambios |
-| 3b · App de Android (.apk) | ✅ Armada y probada el 2026-11-28 (ver "App de Android" abajo). ⏳ Falta que el usuario la instale en su Samsung |
+| 3b · App de Android (.apk) | ✅ Armada y probada el 2026-11-28 (ver "App de Android" abajo). El usuario la descargó en su Samsung ese mismo día y la está probando |
 | 4 · Futuro (nube, Claude dentro de la app, medidas corporales) | Opcional |
 
 **Dibujos de los ejercicios (2026-11-28):** quedaban 53 sin dibujo. Se le mostró al usuario https://claude.ai/artifact/UwSuXmXZphDnF2cizEDQ5F, con dos partes:
