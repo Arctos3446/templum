@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { leerAjustes } from './ajustes'
+import { esApp, pantallaEncendida } from './nativo'
 
 // Aviso al terminar el descanso: una campanita suave hecha con el navegador
 // (sin archivos de audio) y una vibración corta.
@@ -50,6 +51,11 @@ export function avisarFinDescanso() {
 /** Mantiene la pantalla encendida mientras la pantalla que lo usa esté abierta. */
 export function usePantallaEncendida(activo: boolean) {
   useEffect(() => {
+    if (esApp) {
+      if (!activo) return
+      pantallaEncendida(true)
+      return () => pantallaEncendida(false)
+    }
     if (!activo || !('wakeLock' in navigator)) return
     let lock: WakeLockSentinel | null = null
     let vivo = true

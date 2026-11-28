@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#3E1C5E</color>
+    <color name="templum_noche">#0D0A10</color>
+    <!-- Fondo detrás de las barras del celular: pergamino en modo claro, Noche en oscuro (values-night). -->
+    <color name="templum_fondo">#E4D9C6</color>
+</resources>

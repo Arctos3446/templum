@@ -6,3 +6,6 @@ dev-dist
 
 # Archivos personales del usuario (no se publican)
 Rutina.md
+
+# App de Android armada (se reparte aparte, no va en el repositorio)
+apk/

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { estiloBarras } from './nativo'
 
 // Tema de la app: automático (sigue al celular), oscuro o claro. Se guarda en este dispositivo.
 export type Tema = 'auto' | 'oscuro' | 'claro'
@@ -23,6 +24,12 @@ function aplicar(tema: Tema) {
   // La barra del navegador (en el celular) toma el color de fondo.
   const fondo = getComputedStyle(root).getPropertyValue('--bg').trim()
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', fondo)
+  estiloBarras(tema)
+}
+
+/** Al abrir la app, el tema guardado ya lo pone index.html; esto ajusta además la barra de arriba (en la app de Android). */
+export function aplicarTemaGuardado() {
+  estiloBarras(leer())
 }
 
 export function useTema(): [Tema, (t: Tema) => void] {

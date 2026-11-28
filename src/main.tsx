@@ -20,8 +20,12 @@ import './styles/parte6.css'
 import './styles/parte7.css'
 import { App } from './App'
 import { pedirAlmacenamientoPersistente } from './db/db'
+import { iniciarApp } from './lib/nativo'
+import { aplicarTemaGuardado } from './lib/tema'
 
 pedirAlmacenamientoPersistente()
+iniciarApp()
+aplicarTemaGuardado()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

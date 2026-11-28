@@ -120,9 +120,13 @@ export function Ajustes() {
             type="button"
             className="act"
             onClick={async () => {
-              await exportarRespaldo()
-              setRespaldo(ultimoRespaldo())
-              toast.mostrar('Respaldo descargado.')
+              try {
+                const donde = await exportarRespaldo()
+                setRespaldo(ultimoRespaldo())
+                toast.mostrar(donde ? `Respaldo guardado en ${donde}.` : 'Respaldo descargado.')
+              } catch {
+                toast.mostrar('No se pudo guardar el respaldo.')
+              }
             }}
           >
             Exportar respaldo completo
@@ -133,8 +137,12 @@ export function Ajustes() {
             type="button"
             className="act"
             onClick={async () => {
-              await exportarCSV()
-              toast.mostrar('Planilla descargada.')
+              try {
+                const donde = await exportarCSV()
+                toast.mostrar(donde ? `Planilla guardada en ${donde}.` : 'Planilla descargada.')
+              } catch {
+                toast.mostrar('No se pudo guardar la planilla.')
+              }
             }}
           >
             Exportar a planilla (CSV)

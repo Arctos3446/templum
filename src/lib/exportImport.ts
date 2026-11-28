@@ -4,6 +4,7 @@ import type { Ejercicio, Entrenamiento, Rutina } from '../db/tipos'
 import { CATALOGO } from '../db/ejercicios'
 import { aInputFecha, hora } from './fechas'
 import { numero, textoDuracion } from './series'
+import { esApp, guardarEnDocumentos } from './nativo'
 
 const CLAVE_RESPALDO = 'templum.ultimoRespaldo'
 const CLAVE_AJUSTES = 'templum.ajustes'
@@ -25,8 +26,12 @@ export function ultimoRespaldo(): number | null {
   return Number.isFinite(v) && v > 0 ? v : null
 }
 
-/** Descarga un archivo (en el celular queda en Descargas). */
-function descargar(nombre: string, contenido: string, tipo: string) {
+/**
+ * Descarga un archivo (en el navegador del celular queda en Descargas).
+ * En la app de Android se guarda en Documentos/Templum y devuelve esa carpeta; en el navegador devuelve null.
+ */
+async function descargar(nombre: string, contenido: string, tipo: string): Promise<string | null> {
+  if (esApp) return guardarEnDocumentos(nombre, contenido)
   const url = URL.createObjectURL(new Blob([contenido], { type: tipo }))
   const a = document.createElement('a')
   a.href = url
@@ -35,9 +40,10 @@ function descargar(nombre: string, contenido: string, tipo: string) {
   a.click()
   a.remove()
   window.setTimeout(() => URL.revokeObjectURL(url), 2000)
+  return null
 }
 
-export async function exportarRespaldo() {
+export async function exportarRespaldo(): Promise<string | null> {
   const r: Respaldo = {
     app: 'templum',
     version: 1,
@@ -48,8 +54,9 @@ export async function exportarRespaldo() {
     ajustes: JSON.parse(localStorage.getItem(CLAVE_AJUSTES) ?? 'null'),
     tema: localStorage.getItem(CLAVE_TEMA),
   }
-  descargar(`templum-respaldo-${aInputFecha(new Date())}.json`, JSON.stringify(r, null, 1), 'application/json')
+  const donde = await descargar(`templum-respaldo-${aInputFecha(new Date())}.json`, JSON.stringify(r, null, 1), 'application/json')
   localStorage.setItem(CLAVE_RESPALDO, String(Date.now()))
+  return donde
 }
 
 /** Lee y revisa un archivo de respaldo. Lanza un error con un mensaje para el usuario si no sirve. */
@@ -88,7 +95,7 @@ export async function borrarTodo() {
 }
 
 /** Planilla con una fila por serie. Usa ";" y coma decimal, como espera Excel en Chile. */
-export async function exportarCSV() {
+export async function exportarCSV(): Promise<string | null> {
   const propios = await db.ejerciciosPropios.toArray()
   const mapa = new Map([...CATALOGO, ...propios].map((e) => [e.id, e]))
   const historial = await db.entrenamientos.orderBy('inicio').toArray()
@@ -119,7 +126,7 @@ export async function exportarCSV() {
     }
   }
   // El BOM al inicio hace que Excel reconozca las tildes.
-  descargar(`templum-planilla-${aInputFecha(new Date())}.csv`, '﻿' + filas.map((f) => f.map(celda).join(';')).join('\r\n'), 'text/csv;charset=utf-8')
+  return descargar(`templum-planilla-${aInputFecha(new Date())}.csv`, '﻿' + filas.map((f) => f.map(celda).join(';')).join('\r\n'), 'text/csv;charset=utf-8')
 }
 
 /** Copia texto al portapapeles (con plan B para navegadores antiguos). */
