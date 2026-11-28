@@ -190,7 +190,10 @@
       "Tríceps"
     ],
     "idOriginal": "Push-Up_Wide",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0077-relaxation.svg",
+      "dibujos/0077-tension.svg"
+    ]
   },
   {
     "id": "flexiones-inclinadas",
@@ -303,7 +306,10 @@
       "Hombros"
     ],
     "idOriginal": "Wide-Grip_Lat_Pulldown",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0093-relaxation.svg",
+      "dibujos/0093-tension.svg"
+    ]
   },
   {
     "id": "jalon-al-pecho-con-agarre-cerrado",
@@ -368,7 +374,10 @@
       "Hombros"
     ],
     "idOriginal": "Bent_Over_Barbell_Row",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0028-relaxation.svg",
+      "dibujos/0028-tension.svg"
+    ]
   },
   {
     "id": "remo-supino-con-barra",
@@ -401,7 +410,10 @@
       "Hombros"
     ],
     "idOriginal": "One-Arm_Dumbbell_Row",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0024-relaxation.svg",
+      "dibujos/0024-tension.svg"
+    ]
   },
   {
     "id": "remo-con-mancuernas",
@@ -416,7 +428,10 @@
       "Hombros"
     ],
     "idOriginal": "Bent_Over_Two-Dumbbell_Row",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0024-relaxation.svg",
+      "dibujos/0024-tension.svg"
+    ]
   },
   {
     "id": "remo-con-pecho-apoyado-en-banco-inclinado",
@@ -533,7 +548,10 @@
       "Trapecio"
     ],
     "idOriginal": "Rack_Pulls",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0099-relaxation.svg",
+      "dibujos/0099-tension.svg"
+    ]
   },
   {
     "id": "hiperextensiones-lumbares",
@@ -677,7 +695,10 @@
       "Isquiotibiales"
     ],
     "idOriginal": "Split_Squat_with_Dumbbells",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0147-relaxation.svg",
+      "dibujos/0147-tension.svg"
+    ]
   },
   {
     "id": "prensa-de-piernas",
@@ -939,7 +960,10 @@
       "Tríceps"
     ],
     "idOriginal": "Standing_Military_Press",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0004-relaxation.svg",
+      "dibujos/0004-tension.svg"
+    ]
   },
   {
     "id": "press-militar-sentado",
@@ -1202,7 +1226,10 @@
       "Antebrazos"
     ],
     "idOriginal": "Reverse_Barbell_Curl",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0257-relaxation.svg",
+      "dibujos/0257-tension.svg"
+    ]
   },
   {
     "id": "extension-de-triceps-en-polea",
@@ -1241,7 +1268,10 @@
     "musculoPrincipal": "Tríceps",
     "musculosSecundarios": [],
     "idOriginal": "Triceps_Overhead_Extension_with_Rope",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0164-relaxation.svg",
+      "dibujos/0164-tension.svg"
+    ]
   },
   {
     "id": "press-frances-con-barra-z",
@@ -1380,7 +1410,10 @@
     "musculoPrincipal": "Abdominales",
     "musculosSecundarios": [],
     "idOriginal": "Reverse_Crunch",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0287-relaxation.svg",
+      "dibujos/0287-tension.svg"
+    ]
   },
   {
     "id": "crunch-oblicuo",
@@ -1391,7 +1424,10 @@
     "musculoPrincipal": "Abdominales",
     "musculosSecundarios": [],
     "idOriginal": "Oblique_Crunches_-_On_The_Floor",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0289-relaxation.svg",
+      "dibujos/0289-tension.svg"
+    ]
   },
   {
     "id": "bicicleta-abdominal",
@@ -1427,7 +1463,10 @@
     "musculoPrincipal": "Abdominales",
     "musculosSecundarios": [],
     "idOriginal": "Ab_Crunch_Machine",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0288-relaxation.svg",
+      "dibujos/0288-tension.svg"
+    ]
   },
   {
     "id": "elevacion-de-piernas-colgado",
@@ -1531,7 +1570,10 @@
       "Hombros"
     ],
     "idOriginal": "Ab_Roller",
-    "dibujos": []
+    "dibujos": [
+      "dibujos/0286-relaxation.svg",
+      "dibujos/0286-tension.svg"
+    ]
   },
   {
     "id": "burpees",
